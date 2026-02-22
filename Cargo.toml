@@ -4,6 +4,9 @@ version = "0.1.0"
 edition = "2021"
 description = "Frame-rate independent signal smoothing primitives (damped spring, 1-Euro, EMA, deadzone)"
 license = "MIT OR Apache-2.0"
+repository = "https://github.com/fushigivt/signal-smooth"
+keywords = ["smoothing", "signal-processing", "gamedev", "no-std", "filter"]
+categories = ["no-std", "game-development", "algorithms"]
 
 [features]
 default = ["std"]
